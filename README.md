@@ -16,3 +16,4 @@ This repository is created to learn Git and GitHub.
 ## My Goal
 
 To understand GitHub and use it professionally in software development.
+I am learning Git and GitHub through practical exercises.
